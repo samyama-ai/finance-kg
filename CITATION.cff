@@ -7,7 +7,7 @@ date-released: "2026-10-14"
 authors:
   - family-names: "Kolimi"
     given-names: "Naresh"
-    affiliation: "Samyama"
+    affiliation: "VaidhyaMegha Private Limited"
 # No SPDX licence fits the data, so `license` is left out: per source, all open: public domain (SEC, FDIC), CC0 (GLEIF, Wikidata), CC BY 4.0 (World Bank), ODC-PDDL (country and currency codes), ECB free reuse with the ECB cited.
 # See the README's License section and the dataset card.
 repository-code: "https://github.com/samyama-ai/finance-kg"
