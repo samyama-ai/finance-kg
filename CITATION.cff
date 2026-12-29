@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this knowledge graph, please cite it as below. README.md's How to cite section has details."
+title: "Finance Knowledge Graph"
+type: dataset
+version: "1.0"
+date-released: "2026-10-14"
+authors:
+  - family-names: "Kolimi"
+    given-names: "Naresh"
+    affiliation: "Samyama"
+# No SPDX licence fits the data, so `license` is left out: per source, all open: public domain (SEC, FDIC), CC0 (GLEIF, Wikidata), CC BY 4.0 (World Bank), ODC-PDDL (country and currency codes), ECB free reuse with the ECB cited.
+# See the README's License section and the dataset card.
+repository-code: "https://github.com/samyama-ai/finance-kg"
+repository-artifact: "https://huggingface.co/datasets/VaidhyaMegha/finance-kg/tree/7be33f06ce8b370b4f3ae6c0eaddfa706f79d754"
+abstract: "Listed companies and their filings, US banks, their holding companies and failures, legal entities and their parents, exchanges and exchange rates from public sources, with a generated layer of institutions, customers, accounts, devices, loans and payments on top. 69,437 nodes and 149,387 edges: 56,043 nodes and 83,041 edges real, 13,394 nodes and 66,346 edges generated, every generated record marked `provenance: \"synthetic\"`."
+keywords:
+  - "knowledge-graph"
+  - "samyama"
+  - "property-graph"
+  - "finance"
+  - "SEC EDGAR"
+  - "FDIC"
+  - "GLEIF"
+  - "financial supervision"
+  - "synthetic payments"
+# The Zenodo DOI for release v1.0 is added here once the deposit is published (KG-06).
