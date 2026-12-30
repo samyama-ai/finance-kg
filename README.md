@@ -147,6 +147,64 @@ the graph it is pointed at.
 
 ## Schema
 
+<!-- schema:begin -->
+<!-- samyama schema finance-embedded.sgsnap | Samyama Graph v1.20.0 | sha256 b0957352fcc5d9691fbe1f65be2737dc3e658231d59616f7ebe1fe044e5481b8 | 2026-12-24 -->
+```mermaid
+graph LR
+    Account["Account<br/>5411"]
+    Alert["Alert<br/>30"]
+    Bank["Bank<br/>4231"]
+    BankFailure["BankFailure<br/>4117"]
+    Company["Company<br/>8004"]
+    Country["Country<br/>249"]
+    Currency["Currency<br/>178"]
+    Customer["Customer<br/>3000"]
+    Device["Device<br/>3653"]
+    Exchange["Exchange<br/>1931"]
+    ExchangeRate["ExchangeRate<br/>2457"]
+    Filing["Filing<br/>14216"]
+    HoldingCompany["HoldingCompany<br/>3328"]
+    Industry["Industry<br/>340"]
+    Institution["Institution<br/>40"]
+    LegalEntity["LegalEntity<br/>16934"]
+    Loan["Loan<br/>1200"]
+    Regulator["Regulator<br/>3"]
+    State["State<br/>55"]
+    WatchlistEntry["WatchlistEntry<br/>60"]
+    Account -->|"DENOMINATED_IN (5411)"| Currency
+    Account -->|"HELD_AT (5411)"| Institution
+    Account -->|"OWNED_BY (5411)"| Customer
+    Account -->|"SIGNED_IN_FROM (5563)"| Device
+    Account -->|"TRANSFER (36681)"| Account
+    Alert -->|"FLAGS (30)"| Account
+    Bank -->|"CONTROLLED_BY (3548)"| HoldingCompany
+    Bank -->|"LOCATED_IN (4231)"| State
+    Bank -->|"SUPERVISED_BY (4229)"| Regulator
+    BankFailure -->|"FAILURE_OF (7)"| Bank
+    BankFailure -->|"OCCURRED_IN (4117)"| State
+    Company -->|"BASED_IN (2253)"| Country
+    Company -->|"IN_INDUSTRY (2372)"| Industry
+    Company -->|"LISTED_ON (8110)"| Exchange
+    Company -->|"SAME_AS (4)"| LegalEntity
+    Country -->|"USES (253)"| Currency
+    Customer -->|"BASED_IN (3000)"| Country
+    Customer -->|"BORROWED (1200)"| Loan
+    Customer -->|"GUARANTEES (600)"| Customer
+    Customer -->|"IN_INDUSTRY (559)"| Industry
+    Customer -->|"LISTED_AS (40)"| WatchlistEntry
+    Exchange -->|"LOCATED_IN (1857)"| Country
+    ExchangeRate -->|"RATE_OF (2457)"| Currency
+    Filing -->|"FILED_BY (14216)"| Company
+    Institution -->|"BASED_IN (40)"| Country
+    LegalEntity -->|"BRANCH_OF (103)"| LegalEntity
+    LegalEntity -->|"CONSOLIDATED_BY (18295)"| LegalEntity
+    LegalEntity -->|"LOCATED_IN (16934)"| Country
+    Loan -->|"DISBURSED_TO (1200)"| Account
+    Loan -->|"ISSUED_BY (1200)"| Institution
+    State -->|"PART_OF (55)"| Country
+```
+<!-- schema:end -->
+
 **20 node labels** — Country, Currency, ExchangeRate, Exchange, State,
 Industry, Company, Filing, Regulator, HoldingCompany, Bank, BankFailure,
 LegalEntity, Institution, Customer, Account, Device, Loan, WatchlistEntry,
