@@ -334,6 +334,32 @@ tests/               pytest, on made-up fixture data
 
 Details are in [`docs/data-provenance.md`](docs/data-provenance.md).
 
+## How to cite
+
+If you use this knowledge graph, cite the release you used. This is release v1.0, published
+on Hugging Face at a pinned revision. [`CITATION.cff`](CITATION.cff) carries the same metadata in
+machine-readable form, and GitHub's "Cite this repository" button reads it.
+
+```bibtex
+@misc{finance_kg_2026,
+  title        = {{Finance Knowledge Graph}},
+  author       = {Kolimi, Naresh},
+  year         = {2026},
+  version      = {1.0},
+  publisher    = {Hugging Face},
+  howpublished = {\url{https://huggingface.co/datasets/VaidhyaMegha/finance-kg/tree/7be33f06ce8b370b4f3ae6c0eaddfa706f79d754}},
+  note         = {Loader: \url{https://github.com/samyama-ai/finance-kg}}
+}
+```
+
+**DOI: to be added once minted.** Release v1.0 is being deposited on Zenodo with its data
+files and a SHA-256 manifest. The DOI goes into this section and into `CITATION.cff` once the
+deposit is published; until then, cite the pinned revision above.
+
+Credit the upstream data as well. Source: World Bank, World Development Indicators. Source:
+European Central Bank. SEC and FDIC data are US government works; GLEIF and Wikidata data are
+CC0.
+
 ## License
 
 Apache 2.0 for the code. The data is not covered by this licence: each source

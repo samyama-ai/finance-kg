@@ -1,0 +1,54 @@
+{
+ "_comment": [
+  "Zenodo deposit metadata for finance-kg release v1.0 (KG-06). Prepared 2026-12-29.",
+  "The deposit carries the data, not only the source: the files of the pinned Hugging Face",
+  "revision in related_identifiers, plus a MANIFEST.sha256 of them. It is made from",
+  "the organisation's Zenodo account, not by the GitHub-release integration, which archives",
+  "source only.",
+  "ORCIDs are listed only for creators who have given one; the others can be added by a",
+  "metadata edit after the deposit. The deposit itself is made and published by a person.",
+  "The relation to the Hugging Face revision is isDerivedFrom, not isIdenticalTo: the deposit",
+  "holds that revision's files byte for byte, plus MANIFEST.sha256, with folders flattened in",
+  "the file names, so the two file sets are not the same.",
+  "Creators are the people whose commits built the graph, read from this repository's history; confirm the list before the deposit."
+ ],
+ "title": "Finance Knowledge Graph",
+ "upload_type": "dataset",
+ "description": "<p>Listed companies and their filings, US banks, their holding companies and failures, legal entities and their parents, exchanges and exchange rates from public sources, with a generated layer of institutions, customers, accounts, devices, loans and payments on top. 69,437 nodes and 149,387 edges: 56,043 nodes and 83,041 edges real, 13,394 nodes and 66,346 edges generated, every generated record marked `provenance: \"synthetic\"`.</p><p>This deposit is release v1.0 as published on Hugging Face (VaidhyaMegha/finance-kg, revision 7be33f06ce8b): the node and edge CSVs and a Samyama Graph snapshot with embeddings (finance-embedded.sgsnap), byte for byte, with a MANIFEST.sha256 listing every file's SHA-256 (sizes are in the Zenodo file list). The loader that rebuilds the graph from its sources is at https://github.com/samyama-ai/finance-kg.</p>",
+ "creators": [
+  {
+   "name": "Kolimi, Naresh",
+   "affiliation": "VaidhyaMegha Private Limited"
+  }
+ ],
+ "license": "other-at",
+ "access_right": "open",
+ "version": "1.0",
+ "publication_date": "2026-10-14",
+ "keywords": [
+  "knowledge-graph",
+  "samyama",
+  "property-graph",
+  "finance",
+  "SEC EDGAR",
+  "FDIC",
+  "GLEIF",
+  "financial supervision",
+  "synthetic payments"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://huggingface.co/datasets/VaidhyaMegha/finance-kg/tree/7be33f06ce8b370b4f3ae6c0eaddfa706f79d754",
+   "relation": "isDerivedFrom",
+   "scheme": "url",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/samyama-ai/finance-kg",
+   "relation": "isSupplementedBy",
+   "scheme": "url",
+   "resource_type": "software"
+  }
+ ],
+ "notes": "Data licence: per source, all open: public domain (SEC, FDIC), CC0 (GLEIF, Wikidata), CC BY 4.0 (World Bank), ODC-PDDL (country and currency codes), ECB free reuse with the ECB cited. The loader code in the GitHub repository is Apache-2.0, which does not cover the data. Attribution: Source: World Bank, World Development Indicators. Source: European Central Bank. SEC and FDIC data are US government works; GLEIF and Wikidata data are CC0."
+}
